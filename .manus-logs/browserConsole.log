@@ -1,0 +1,59 @@
+[2026-04-15T07:56:03.964Z] {"timestamp":1776239761488,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-15T07:56:03.964Z] {"timestamp":1776239762565,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-15T07:56:06.448Z] {"timestamp":1776239765312,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-04-15T07:57:11.949Z] {"timestamp":1776239831639,"level":"WARN","args":["THREE.WebGLShadowMap: PCFSoftShadowMap has been deprecated. Using PCFShadowMap instead."],"stack":null}
+[2026-04-15T07:58:34.986Z] {"timestamp":1776239912692,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-15T07:58:34.986Z] {"timestamp":1776239913028,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-15T07:58:34.986Z] {"timestamp":1776239913867,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-04-15T07:58:54.950Z] {"timestamp":1776239933334,"level":"WARN","args":["THREE.WebGLShadowMap: PCFSoftShadowMap has been deprecated. Using PCFShadowMap instead."],"stack":null}
+[2026-04-15T08:02:28.224Z] {"timestamp":1776240146135,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-15T08:02:28.224Z] {"timestamp":1776240146468,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-15T08:02:28.224Z] {"timestamp":1776240146554,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-04-15T08:02:34.234Z] {"timestamp":1776240153617,"level":"WARN","args":["THREE.WebGLShadowMap: PCFSoftShadowMap has been deprecated. Using PCFShadowMap instead."],"stack":null}
+[2026-04-15T08:50:08.480Z] {"timestamp":1776243005989,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-15T08:50:08.480Z] {"timestamp":1776243006331,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-15T08:50:10.111Z] {"timestamp":1776243009174,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-04-15T08:53:28.384Z] {"timestamp":1776243206281,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-15T08:53:28.384Z] {"timestamp":1776243206712,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-15T08:53:28.384Z] {"timestamp":1776243207240,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-04-15T08:53:40.386Z] {"timestamp":1776243218649,"level":"WARN","args":["THREE.WebGLShadowMap: PCFSoftShadowMap has been deprecated. Using PCFShadowMap instead."],"stack":null}
+[2026-04-15T08:56:21.961Z] {"timestamp":1776243379637,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-15T08:56:21.961Z] {"timestamp":1776243379960,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-15T08:56:21.961Z] {"timestamp":1776243380621,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-04-15T09:20:23.748Z] {"timestamp":1776244820122,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-15T09:20:23.748Z] {"timestamp":1776244820458,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-15T09:20:23.748Z] {"timestamp":1776244820805,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-04-15T09:24:58.969Z] {"timestamp":1776245098498,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/RecipeBuilder.tsx"],"stack":null}
+[2026-04-15T09:24:58.969Z] {"timestamp":1776245098498,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-15T09:25:15.047Z] {"timestamp":1776245114135,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/RecipeBuilder.tsx"],"stack":null}
+[2026-04-15T09:25:15.047Z] {"timestamp":1776245114135,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-15T09:25:47.997Z] {"timestamp":1776245133761,"level":"DEBUG","args":["[vite]","hot updated: /src/App.tsx"],"stack":null}
+[2026-04-15T09:25:47.997Z] {"timestamp":1776245133761,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-15T09:27:48.095Z] {"timestamp":1776245217674,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-15T09:27:48.095Z] {"timestamp":1776245217675,"level":"DEBUG","args":["[vite]","hot updated: /src/components/ChatPanel.tsx"],"stack":null}
+[2026-04-15T09:27:48.095Z] {"timestamp":1776245223357,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-15T09:27:48.095Z] {"timestamp":1776245223357,"level":"DEBUG","args":["[vite]","hot updated: /src/components/ChatPanel.tsx"],"stack":null}
+[2026-04-15T09:27:48.095Z] {"timestamp":1776245239703,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-15T09:27:48.095Z] {"timestamp":1776245239703,"level":"DEBUG","args":["[vite]","hot updated: /src/components/PropertiesPanel.tsx"],"stack":null}
+[2026-04-15T09:28:48.038Z] {"timestamp":1776245281227,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-15T09:28:48.038Z] {"timestamp":1776245281227,"level":"DEBUG","args":["[vite]","hot updated: /src/components/CameraToolsPanel.tsx"],"stack":null}
+[2026-04-15T09:28:48.038Z] {"timestamp":1776245286993,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-15T09:28:48.038Z] {"timestamp":1776245286993,"level":"DEBUG","args":["[vite]","hot updated: /src/components/CameraToolsPanel.tsx"],"stack":null}
+[2026-04-15T09:28:48.038Z] {"timestamp":1776245313714,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-15T09:28:48.038Z] {"timestamp":1776245313714,"level":"DEBUG","args":["[vite]","hot updated: /src/components/AgentChatPane.tsx"],"stack":null}
+[2026-04-15T09:29:19.074Z] {"timestamp":1776245356663,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-15T09:29:19.074Z] {"timestamp":1776245357635,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-04-15T09:29:19.074Z] {"timestamp":1776245357737,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-15T09:30:50.978Z] {"timestamp":1776245449787,"level":"WARN","args":["THREE.WebGLShadowMap: PCFSoftShadowMap has been deprecated. Using PCFShadowMap instead."],"stack":null}
+[2026-04-15T09:31:45.003Z] {"timestamp":1776245504043,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/RecipeBuilder.tsx"],"stack":null}
+[2026-04-15T09:31:45.003Z] {"timestamp":1776245504043,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-15T09:31:48.125Z] {"timestamp":1776245504054,"level":"DEBUG","args":["[vite]","hot updated: /src/pages/RecipeBuilder.tsx"],"stack":null}
+[2026-04-15T09:31:48.125Z] {"timestamp":1776245504054,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-04-15T09:32:19.020Z] {"timestamp":1776245536223,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-15T09:32:19.020Z] {"timestamp":1776245536551,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-15T09:32:19.020Z] {"timestamp":1776245537172,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-04-15T09:32:50.017Z] {"timestamp":1776245568786,"level":"WARN","args":["THREE.WebGLShadowMap: PCFSoftShadowMap has been deprecated. Using PCFShadowMap instead."],"stack":null}
+[2026-04-15T10:17:15.184Z] {"timestamp":1776248233126,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-04-15T10:17:15.184Z] {"timestamp":1776248233465,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-04-15T10:17:15.184Z] {"timestamp":1776248233862,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-04-15T10:17:17.217Z] {"timestamp":1776248236862,"level":"WARN","args":["THREE.WebGLShadowMap: PCFSoftShadowMap has been deprecated. Using PCFShadowMap instead."],"stack":null}
