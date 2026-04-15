@@ -1,0 +1,285 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+  DESIGN: GenStudio — Focused Workflows Style
+  Warm gray canvas background, floating white panels with large radius,
+  Meta blue accents, system font stack, subtle shadows.
+  Matches the Focused Workflows prototype aesthetic.
+*/
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'Source Code Pro', ui-monospace, monospace;
+  /* Canvas warm gray */
+  --color-canvas: oklch(0.92 0.008 70);
+  --color-canvas-dark: oklch(0.88 0.008 70);
+  --color-warm-shadow: rgba(0,0,0,0.06);
+  --color-warm-border: oklch(0.92 0.003 260);
+  --color-viewport: oklch(0.99 0.002 260);
+  /* Meta blue */
+  --color-meta-blue: oklch(0.55 0.20 260);
+  /* Node category colors */
+  --color-node-character: oklch(0.55 0.18 155);
+  --color-node-mechanic: oklch(0.55 0.18 255);
+  --color-node-environment: oklch(0.55 0.15 170);
+  --color-node-economy: oklch(0.60 0.16 80);
+  --color-node-narrative: oklch(0.55 0.15 310);
+  --color-node-audio: oklch(0.60 0.15 40);
+  --color-node-social: oklch(0.55 0.15 220);
+  --color-node-meta: oklch(0.50 0.12 280);
+}
+
+:root {
+  --radius: 0.75rem;
+  /* Clean white background */
+  --background: oklch(0.99 0.002 260);
+  --foreground: oklch(0.15 0.01 70);
+  /* Floating panels are white */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.15 0.01 70);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.15 0.01 70);
+  /* Meta blue primary */
+  --primary: oklch(0.55 0.20 260);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.97 0.003 260);
+  --secondary-foreground: oklch(0.35 0.01 70);
+  --muted: oklch(0.96 0.003 260);
+  --muted-foreground: oklch(0.50 0.01 70);
+  --accent: oklch(0.94 0.015 260);
+  --accent-foreground: oklch(0.25 0.01 260);
+  --destructive: oklch(0.55 0.22 25);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.92 0.003 260);
+  --input: oklch(0.95 0.003 260);
+  --ring: oklch(0.55 0.20 260);
+  --chart-1: oklch(0.55 0.20 260);
+  --chart-2: oklch(0.60 0.15 260);
+  --chart-3: oklch(0.55 0.15 170);
+  --chart-4: oklch(0.55 0.18 155);
+  --chart-5: oklch(0.60 0.16 80);
+  --sidebar: oklch(0.98 0.002 70);
+  --sidebar-foreground: oklch(0.25 0.01 70);
+  --sidebar-primary: oklch(0.55 0.20 260);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.95 0.015 260);
+  --sidebar-accent-foreground: oklch(0.25 0.01 260);
+  --sidebar-border: oklch(0.90 0.005 70);
+  --sidebar-ring: oklch(0.55 0.20 260);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [type="button"]:not(:disabled),
+  [type="submit"]:not(:disabled),
+  [type="reset"]:not(:disabled),
+  a[href],
+  select:not(:disabled),
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled) {
+    @apply cursor-pointer;
+  }
+}
+
+@layer components {
+  .container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .flex {
+    min-height: 0;
+    min-width: 0;
+  }
+
+  @media (min-width: 640px) {
+    .container {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container {
+      padding-left: 2rem;
+      padding-right: 2rem;
+      max-width: 1280px;
+    }
+  }
+
+  /* Floating panel base style — matches Focused Workflows */
+  .floating-panel {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 4px 12px rgba(0,0,0,0.04);
+    border: 1px solid oklch(0.90 0.005 70);
+  }
+
+  /* Tag pill — like the "Camera Workflow" tag */
+  .tag-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 9999px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .tag-pill-blue {
+    background: oklch(0.94 0.03 260);
+    color: oklch(0.45 0.20 260);
+  }
+
+  .tag-pill-green {
+    background: oklch(0.94 0.03 155);
+    color: oklch(0.40 0.15 155);
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes scaleIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes nodeAppear {
+    from { opacity: 0; transform: scale(0.5); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes subtlePulse {
+    0%, 100% { opacity: 0.6; }
+    50% { opacity: 1; }
+  }
+
+  @keyframes bloomOut {
+    from { opacity: 0; transform: scale(0) translateY(0); }
+    60% { opacity: 1; transform: scale(1.08); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 0.5s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-node-appear {
+    animation: nodeAppear 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+
+  .animate-subtle-pulse {
+    animation: subtlePulse 3s ease-in-out infinite;
+  }
+
+  .animate-bloom-out {
+    animation: bloomOut 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes ripplePulse {
+  0% { box-shadow: 0 0 0 0 oklch(0.55 0.20 260 / 0.3); }
+  70% { box-shadow: 0 0 0 8px oklch(0.55 0.20 260 / 0); }
+  100% { box-shadow: 0 0 0 0 oklch(0.55 0.20 260 / 0); }
+}
+
+.animate-ripple-pulse {
+  animation: ripplePulse 1.5s ease-in-out infinite;
+}
+
+/* Custom slider thumb styling */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid currentColor;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+  cursor: pointer;
+  margin-top: -4px;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid currentColor;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+}
+
+input[type="range"]::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+}
